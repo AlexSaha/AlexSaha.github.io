@@ -44,10 +44,8 @@ window.APPS = [
       { title: "Apple Fitness",        text: "Counts toward your daily goals on Apple Watch and Fitness." }
     ],
     screenshots: [
-      "images/trek-tracker/1.png",
-      "images/trek-tracker/2.png",
-      "images/trek-tracker/3.png",
-      "images/trek-tracker/4.png"
+      "images/trek-tracker/MapScreen.png",
+      "images/trek-tracker/DetailsScreen.png"
     ]
   }
 
